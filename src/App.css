@@ -1,0 +1,30 @@
+body {
+  text-align: center;
+  display: contents;
+}
+
+*.add {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  width: 600px;
+  font-size: xx-large;
+}
+
+.add input {
+  height: 30px;
+}
+.ad input{
+height: 120px;
+}
+.ad{
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  width: 600px;
+  font-size: xx-large;
+
+}
+.button{
+  text-align: left;
+}
